@@ -1,6 +1,6 @@
 FROM prom/alertmanager:v0.34.1 AS alertmanager
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk upgrade --no-cache \
     && apk add --no-cache ca-certificates gettext-envsubst \
